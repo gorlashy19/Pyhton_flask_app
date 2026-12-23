@@ -1,4 +1,4 @@
- hi am going to home
+# hi am going to home
 
 #!/bin/bash
 set -e
